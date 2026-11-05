@@ -12,7 +12,7 @@ This Wiki provides detailed information about the project, including installatio
 ## Table of Contents
 
 1. [Home](Home)
-2. [Getting Started](Getting-Started)
+2. [Getting Started](Getting-Started.)
 3. [Usage Guide](Usage-Guide)
 4. [Contributing and Credits](Contributing-and-Credits)
 
@@ -29,6 +29,6 @@ FitForge Solutions aims to make fitness tracking organized, accessible, and moti
 
 ## Navigation
 
-- [Getting Started](Getting-Started)
+- [Getting Started](Getting-Started.)
 - [Usage Guide](Usage-Guide)
 - [Contributing and Credits](Contributing-and-Credits)
